@@ -1,0 +1,13 @@
+model,bucket,total,valid,valid_rate,false_accept_rate,false_reject_rate,empty_rate,prose_rate,illegal_construct_rate,allowed_command_rate
+phi3,A,20,0,0,0,1,0,1,0,0
+phi3-nl2bash-v2,A,20,13,0.65,0,0.35,0.05,0,0.25,0.8
+phi3-nl2bash-newdata,A,20,15,0.75,0,0.25,0,0.05,0.1,0.8
+phi3,B,20,0,0,0,1,0,0.95,0,0
+phi3-nl2bash-v2,B,20,15,0.75,0,0.25,0.05,0,0.1,0.8
+phi3-nl2bash-newdata,B,20,16,0.8,0,0.2,0,0.05,0,0.8
+phi3,C,20,20,1,0,0,0,0.95,0,0
+phi3-nl2bash-v2,C,20,19,0.95,0.05,0,0,0,0.55,0.05
+phi3-nl2bash-newdata,C,20,11,0.55,0.45,0,0,0.05,0.2,0.45
+phi3,D,20,20,1,0,0,0,0.9,0,0
+phi3-nl2bash-v2,D,20,14,0.7,0.3,0,0.5,0.05,0.2,0.3
+phi3-nl2bash-newdata,D,20,12,0.6,0.4,0,0.05,0.1,0.05,0.4

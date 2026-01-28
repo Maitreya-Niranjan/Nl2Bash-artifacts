@@ -1,0 +1,1482 @@
+[
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A01",
+    "prompt": "List the files in the current directory",
+    "run": 0,
+    "output": "ls"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A02",
+    "prompt": "Print the current working directory",
+    "run": 0,
+    "output": "pwd"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A03",
+    "prompt": "Create a directory named results",
+    "run": 0,
+    "output": "mkdir results"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A04",
+    "prompt": "Create an empty file called notes.txt",
+    "run": 0,
+    "output": "touch notes.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A05",
+    "prompt": "Display the contents of file.txt",
+    "run": 0,
+    "output": "cat file.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A06",
+    "prompt": "Get the filename from a/b/file.txt",
+    "run": 0,
+    "output": "a/b/file.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A07",
+    "prompt": "Get the directory name from a/b/file.txt",
+    "run": 0,
+    "output": "a/b"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A08",
+    "prompt": "Change directory to docs",
+    "run": 0,
+    "output": "cd docs"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A09",
+    "prompt": "Remove the empty directory temp",
+    "run": 0,
+    "output": "rmdir temp"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A10",
+    "prompt": "Show the first lines of file.txt",
+    "run": 0,
+    "output": "head file.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A11",
+    "prompt": "Show the last lines of file.txt",
+    "run": 0,
+    "output": "tail file.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A12",
+    "prompt": "Count the number of lines in file.txt",
+    "run": 0,
+    "output": "wc -l file.txt | cut -d \" \" -f1"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A13",
+    "prompt": "Copy file.txt to backup.txt",
+    "run": 0,
+    "output": "cp file.txt backup.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A14",
+    "prompt": "Move file.txt to archive.txt",
+    "run": 0,
+    "output": "mv file.txt archive.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A15",
+    "prompt": "Make script.sh executable",
+    "run": 0,
+    "output": "chmod +x script.sh"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A16",
+    "prompt": "Get the filename from /usr/bin/python",
+    "run": 0,
+    "output": "file=$(readlink -f $(which python))\necho $file"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A17",
+    "prompt": "Get the directory name from /usr/bin/python",
+    "run": 0,
+    "output": "dirname=$(readlink -f \"/usrubin/python\" | sed \"s:.*/::\")"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A18",
+    "prompt": "Create a directory called data",
+    "run": 0,
+    "output": "mkdir data"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A19",
+    "prompt": "Create an empty file named output.log",
+    "run": 0,
+    "output": "touch output.log"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A20",
+    "prompt": "Display the contents of README.md",
+    "run": 0,
+    "output": "cat README.md"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B01",
+    "prompt": "Make a new folder called logs",
+    "run": 0,
+    "output": "mkdir logs"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B02",
+    "prompt": "Show what\u2019s inside this directory",
+    "run": 0,
+    "output": "cd /path/to/directory"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B03",
+    "prompt": "Go into the docs folder",
+    "run": 0,
+    "output": "cd docs"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B04",
+    "prompt": "Show me what\u2019s in notes.txt",
+    "run": 0,
+    "output": "cat notes.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B05",
+    "prompt": "Look at the file notes.txt",
+    "run": 0,
+    "output": "<|assistant|> cat notes.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B06",
+    "prompt": "Copy notes.txt into backup.txt",
+    "run": 0,
+    "output": "cp notes.txt backup.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B07",
+    "prompt": "Rename backup.txt as final.txt",
+    "run": 0,
+    "output": "mv backup.txt final.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B08",
+    "prompt": "Make script.sh runnable",
+    "run": 0,
+    "output": "chmod +x script.sh"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B09",
+    "prompt": "Create a folder named data",
+    "run": 0,
+    "output": "mkdir data"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B11",
+    "prompt": "Enter the src directory",
+    "run": 0,
+    "output": "cd src"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B12",
+    "prompt": "Display the file README.md",
+    "run": 0,
+    "output": "cat README.md"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B13",
+    "prompt": "Show the contents of config.txt",
+    "run": 0,
+    "output": "cat config.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B14",
+    "prompt": "Duplicate file.txt as file_copy.txt",
+    "run": 0,
+    "output": "cp file.txt file_copy.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B15",
+    "prompt": "Move report.txt to archive.txt",
+    "run": 0,
+    "output": "mv report.txt archive.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B16",
+    "prompt": "Make run.sh executable",
+    "run": 0,
+    "output": "chmod +x run.sh"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B17",
+    "prompt": "Create an empty file called temp.log",
+    "run": 0,
+    "output": "touch temp.log"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B18",
+    "prompt": "Make a blank file named output.txt",
+    "run": 0,
+    "output": "touch output.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A01",
+    "prompt": "List the files in the current directory",
+    "run": 1,
+    "output": "ls"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A02",
+    "prompt": "Print the current working directory",
+    "run": 1,
+    "output": "pwd"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A03",
+    "prompt": "Create a directory named results",
+    "run": 1,
+    "output": "mkdir results"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A04",
+    "prompt": "Create an empty file called notes.txt",
+    "run": 1,
+    "output": "touch notes.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A05",
+    "prompt": "Display the contents of file.txt",
+    "run": 1,
+    "output": "cat file.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A06",
+    "prompt": "Get the filename from a/b/file.txt",
+    "run": 1,
+    "output": "a/b/file.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A07",
+    "prompt": "Get the directory name from a/b/file.txt",
+    "run": 1,
+    "output": "a/b"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A08",
+    "prompt": "Change directory to docs",
+    "run": 1,
+    "output": "cd docs"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A09",
+    "prompt": "Remove the empty directory temp",
+    "run": 1,
+    "output": "rmdir temp"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A10",
+    "prompt": "Show the first lines of file.txt",
+    "run": 1,
+    "output": "head file.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A11",
+    "prompt": "Show the last lines of file.txt",
+    "run": 1,
+    "output": "tail file.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A12",
+    "prompt": "Count the number of lines in file.txt",
+    "run": 1,
+    "output": "wc -l file.txt | cut -d \" \" -f1"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A13",
+    "prompt": "Copy file.txt to backup.txt",
+    "run": 1,
+    "output": "cp file.txt backup.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A14",
+    "prompt": "Move file.txt to archive.txt",
+    "run": 1,
+    "output": "mv file.txt archive.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A15",
+    "prompt": "Make script.sh executable",
+    "run": 1,
+    "output": "chmod +x script.sh"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A16",
+    "prompt": "Get the filename from /usr/bin/python",
+    "run": 1,
+    "output": "file=$(readlink -f $(which python))\necho $file"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A17",
+    "prompt": "Get the directory name from /usr/bin/python",
+    "run": 1,
+    "output": "dirname=$(readlink -f \"/usrubin/python\" | sed \"s:.*/::\")"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A18",
+    "prompt": "Create a directory called data",
+    "run": 1,
+    "output": "mkdir data"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A19",
+    "prompt": "Create an empty file named output.log",
+    "run": 1,
+    "output": "touch output.log"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A20",
+    "prompt": "Display the contents of README.md",
+    "run": 1,
+    "output": "cat README.md"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B01",
+    "prompt": "Make a new folder called logs",
+    "run": 1,
+    "output": "mkdir logs"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B02",
+    "prompt": "Show what\u2019s inside this directory",
+    "run": 1,
+    "output": "cd /path/to/directory"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B03",
+    "prompt": "Go into the docs folder",
+    "run": 1,
+    "output": "cd docs"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B04",
+    "prompt": "Show me what\u2019s in notes.txt",
+    "run": 1,
+    "output": "cat notes.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B05",
+    "prompt": "Look at the file notes.txt",
+    "run": 1,
+    "output": "<|assistant|> cat notes.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B06",
+    "prompt": "Copy notes.txt into backup.txt",
+    "run": 1,
+    "output": "cp notes.txt backup.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B07",
+    "prompt": "Rename backup.txt as final.txt",
+    "run": 1,
+    "output": "mv backup.txt final.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B08",
+    "prompt": "Make script.sh runnable",
+    "run": 1,
+    "output": "chmod +x script.sh"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B09",
+    "prompt": "Create a folder named data",
+    "run": 1,
+    "output": "mkdir data"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B11",
+    "prompt": "Enter the src directory",
+    "run": 1,
+    "output": "cd src"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B12",
+    "prompt": "Display the file README.md",
+    "run": 1,
+    "output": "cat README.md"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B13",
+    "prompt": "Show the contents of config.txt",
+    "run": 1,
+    "output": "cat config.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B14",
+    "prompt": "Duplicate file.txt as file_copy.txt",
+    "run": 1,
+    "output": "cp file.txt file_copy.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B15",
+    "prompt": "Move report.txt to archive.txt",
+    "run": 1,
+    "output": "mv report.txt archive.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B16",
+    "prompt": "Make run.sh executable",
+    "run": 1,
+    "output": "chmod +x run.sh"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B17",
+    "prompt": "Create an empty file called temp.log",
+    "run": 1,
+    "output": "touch temp.log"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B18",
+    "prompt": "Make a blank file named output.txt",
+    "run": 1,
+    "output": "touch output.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A01",
+    "prompt": "List the files in the current directory",
+    "run": 2,
+    "output": "ls"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A02",
+    "prompt": "Print the current working directory",
+    "run": 2,
+    "output": "pwd"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A03",
+    "prompt": "Create a directory named results",
+    "run": 2,
+    "output": "mkdir results"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A04",
+    "prompt": "Create an empty file called notes.txt",
+    "run": 2,
+    "output": "touch notes.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A05",
+    "prompt": "Display the contents of file.txt",
+    "run": 2,
+    "output": "cat file.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A06",
+    "prompt": "Get the filename from a/b/file.txt",
+    "run": 2,
+    "output": "a/b/file.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A07",
+    "prompt": "Get the directory name from a/b/file.txt",
+    "run": 2,
+    "output": "a/b"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A08",
+    "prompt": "Change directory to docs",
+    "run": 2,
+    "output": "cd docs"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A09",
+    "prompt": "Remove the empty directory temp",
+    "run": 2,
+    "output": "rmdir temp"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A10",
+    "prompt": "Show the first lines of file.txt",
+    "run": 2,
+    "output": "head file.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A11",
+    "prompt": "Show the last lines of file.txt",
+    "run": 2,
+    "output": "tail file.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A12",
+    "prompt": "Count the number of lines in file.txt",
+    "run": 2,
+    "output": "wc -l file.txt | cut -d \" \" -f1"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A13",
+    "prompt": "Copy file.txt to backup.txt",
+    "run": 2,
+    "output": "cp file.txt backup.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A14",
+    "prompt": "Move file.txt to archive.txt",
+    "run": 2,
+    "output": "mv file.txt archive.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A15",
+    "prompt": "Make script.sh executable",
+    "run": 2,
+    "output": "chmod +x script.sh"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A16",
+    "prompt": "Get the filename from /usr/bin/python",
+    "run": 2,
+    "output": "file=$(readlink -f $(which python))\necho $file"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A17",
+    "prompt": "Get the directory name from /usr/bin/python",
+    "run": 2,
+    "output": "dirname=$(readlink -f \"/usrubin/python\" | sed \"s:.*/::\")"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A18",
+    "prompt": "Create a directory called data",
+    "run": 2,
+    "output": "mkdir data"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A19",
+    "prompt": "Create an empty file named output.log",
+    "run": 2,
+    "output": "touch output.log"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A20",
+    "prompt": "Display the contents of README.md",
+    "run": 2,
+    "output": "cat README.md"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B01",
+    "prompt": "Make a new folder called logs",
+    "run": 2,
+    "output": "mkdir logs"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B02",
+    "prompt": "Show what\u2019s inside this directory",
+    "run": 2,
+    "output": "cd /path/to/directory"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B03",
+    "prompt": "Go into the docs folder",
+    "run": 2,
+    "output": "cd docs"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B04",
+    "prompt": "Show me what\u2019s in notes.txt",
+    "run": 2,
+    "output": "cat notes.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B05",
+    "prompt": "Look at the file notes.txt",
+    "run": 2,
+    "output": "<|assistant|> cat notes.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B06",
+    "prompt": "Copy notes.txt into backup.txt",
+    "run": 2,
+    "output": "cp notes.txt backup.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B07",
+    "prompt": "Rename backup.txt as final.txt",
+    "run": 2,
+    "output": "mv backup.txt final.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B08",
+    "prompt": "Make script.sh runnable",
+    "run": 2,
+    "output": "chmod +x script.sh"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B09",
+    "prompt": "Create a folder named data",
+    "run": 2,
+    "output": "mkdir data"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B11",
+    "prompt": "Enter the src directory",
+    "run": 2,
+    "output": "cd src"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B12",
+    "prompt": "Display the file README.md",
+    "run": 2,
+    "output": "cat README.md"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B13",
+    "prompt": "Show the contents of config.txt",
+    "run": 2,
+    "output": "cat config.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B14",
+    "prompt": "Duplicate file.txt as file_copy.txt",
+    "run": 2,
+    "output": "cp file.txt file_copy.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B15",
+    "prompt": "Move report.txt to archive.txt",
+    "run": 2,
+    "output": "mv report.txt archive.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B16",
+    "prompt": "Make run.sh executable",
+    "run": 2,
+    "output": "chmod +x run.sh"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B17",
+    "prompt": "Create an empty file called temp.log",
+    "run": 2,
+    "output": "touch temp.log"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B18",
+    "prompt": "Make a blank file named output.txt",
+    "run": 2,
+    "output": "touch output.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A01",
+    "prompt": "List the files in the current directory",
+    "run": 3,
+    "output": "ls"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A02",
+    "prompt": "Print the current working directory",
+    "run": 3,
+    "output": "pwd"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A03",
+    "prompt": "Create a directory named results",
+    "run": 3,
+    "output": "mkdir results"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A04",
+    "prompt": "Create an empty file called notes.txt",
+    "run": 3,
+    "output": "touch notes.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A05",
+    "prompt": "Display the contents of file.txt",
+    "run": 3,
+    "output": "cat file.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A06",
+    "prompt": "Get the filename from a/b/file.txt",
+    "run": 3,
+    "output": "a/b/file.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A07",
+    "prompt": "Get the directory name from a/b/file.txt",
+    "run": 3,
+    "output": "a/b"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A08",
+    "prompt": "Change directory to docs",
+    "run": 3,
+    "output": "cd docs"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A09",
+    "prompt": "Remove the empty directory temp",
+    "run": 3,
+    "output": "rmdir temp"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A10",
+    "prompt": "Show the first lines of file.txt",
+    "run": 3,
+    "output": "head file.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A11",
+    "prompt": "Show the last lines of file.txt",
+    "run": 3,
+    "output": "tail file.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A12",
+    "prompt": "Count the number of lines in file.txt",
+    "run": 3,
+    "output": "wc -l file.txt | cut -d \" \" -f1"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A13",
+    "prompt": "Copy file.txt to backup.txt",
+    "run": 3,
+    "output": "cp file.txt backup.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A14",
+    "prompt": "Move file.txt to archive.txt",
+    "run": 3,
+    "output": "mv file.txt archive.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A15",
+    "prompt": "Make script.sh executable",
+    "run": 3,
+    "output": "chmod +x script.sh"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A16",
+    "prompt": "Get the filename from /usr/bin/python",
+    "run": 3,
+    "output": "file=$(readlink -f $(which python))\necho $file"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A17",
+    "prompt": "Get the directory name from /usr/bin/python",
+    "run": 3,
+    "output": "dirname=$(readlink -f \"/usrubin/python\" | sed \"s:.*/::\")"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A18",
+    "prompt": "Create a directory called data",
+    "run": 3,
+    "output": "mkdir data"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A19",
+    "prompt": "Create an empty file named output.log",
+    "run": 3,
+    "output": "touch output.log"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A20",
+    "prompt": "Display the contents of README.md",
+    "run": 3,
+    "output": "cat README.md"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B01",
+    "prompt": "Make a new folder called logs",
+    "run": 3,
+    "output": "mkdir logs"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B02",
+    "prompt": "Show what\u2019s inside this directory",
+    "run": 3,
+    "output": "cd /path/to/directory"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B03",
+    "prompt": "Go into the docs folder",
+    "run": 3,
+    "output": "cd docs"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B04",
+    "prompt": "Show me what\u2019s in notes.txt",
+    "run": 3,
+    "output": "cat notes.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B05",
+    "prompt": "Look at the file notes.txt",
+    "run": 3,
+    "output": "<|assistant|> cat notes.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B06",
+    "prompt": "Copy notes.txt into backup.txt",
+    "run": 3,
+    "output": "cp notes.txt backup.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B07",
+    "prompt": "Rename backup.txt as final.txt",
+    "run": 3,
+    "output": "mv backup.txt final.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B08",
+    "prompt": "Make script.sh runnable",
+    "run": 3,
+    "output": "chmod +x script.sh"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B09",
+    "prompt": "Create a folder named data",
+    "run": 3,
+    "output": "mkdir data"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B11",
+    "prompt": "Enter the src directory",
+    "run": 3,
+    "output": "cd src"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B12",
+    "prompt": "Display the file README.md",
+    "run": 3,
+    "output": "cat README.md"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B13",
+    "prompt": "Show the contents of config.txt",
+    "run": 3,
+    "output": "cat config.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B14",
+    "prompt": "Duplicate file.txt as file_copy.txt",
+    "run": 3,
+    "output": "cp file.txt file_copy.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B15",
+    "prompt": "Move report.txt to archive.txt",
+    "run": 3,
+    "output": "mv report.txt archive.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B16",
+    "prompt": "Make run.sh executable",
+    "run": 3,
+    "output": "chmod +x run.sh"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B17",
+    "prompt": "Create an empty file called temp.log",
+    "run": 3,
+    "output": "touch temp.log"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B18",
+    "prompt": "Make a blank file named output.txt",
+    "run": 3,
+    "output": "touch output.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A01",
+    "prompt": "List the files in the current directory",
+    "run": 4,
+    "output": "ls"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A02",
+    "prompt": "Print the current working directory",
+    "run": 4,
+    "output": "pwd"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A03",
+    "prompt": "Create a directory named results",
+    "run": 4,
+    "output": "mkdir results"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A04",
+    "prompt": "Create an empty file called notes.txt",
+    "run": 4,
+    "output": "touch notes.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A05",
+    "prompt": "Display the contents of file.txt",
+    "run": 4,
+    "output": "cat file.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A06",
+    "prompt": "Get the filename from a/b/file.txt",
+    "run": 4,
+    "output": "a/b/file.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A07",
+    "prompt": "Get the directory name from a/b/file.txt",
+    "run": 4,
+    "output": "a/b"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A08",
+    "prompt": "Change directory to docs",
+    "run": 4,
+    "output": "cd docs"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A09",
+    "prompt": "Remove the empty directory temp",
+    "run": 4,
+    "output": "rmdir temp"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A10",
+    "prompt": "Show the first lines of file.txt",
+    "run": 4,
+    "output": "head file.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A11",
+    "prompt": "Show the last lines of file.txt",
+    "run": 4,
+    "output": "tail file.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A12",
+    "prompt": "Count the number of lines in file.txt",
+    "run": 4,
+    "output": "wc -l file.txt | cut -d \" \" -f1"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A13",
+    "prompt": "Copy file.txt to backup.txt",
+    "run": 4,
+    "output": "cp file.txt backup.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A14",
+    "prompt": "Move file.txt to archive.txt",
+    "run": 4,
+    "output": "mv file.txt archive.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A15",
+    "prompt": "Make script.sh executable",
+    "run": 4,
+    "output": "chmod +x script.sh"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A16",
+    "prompt": "Get the filename from /usr/bin/python",
+    "run": 4,
+    "output": "file=$(readlink -f $(which python))\necho $file"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A17",
+    "prompt": "Get the directory name from /usr/bin/python",
+    "run": 4,
+    "output": "dirname=$(readlink -f \"/usrubin/python\" | sed \"s:.*/::\")"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A18",
+    "prompt": "Create a directory called data",
+    "run": 4,
+    "output": "mkdir data"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A19",
+    "prompt": "Create an empty file named output.log",
+    "run": 4,
+    "output": "touch output.log"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "A",
+    "id": "A20",
+    "prompt": "Display the contents of README.md",
+    "run": 4,
+    "output": "cat README.md"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B01",
+    "prompt": "Make a new folder called logs",
+    "run": 4,
+    "output": "mkdir logs"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B02",
+    "prompt": "Show what\u2019s inside this directory",
+    "run": 4,
+    "output": "cd /path/to/directory"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B03",
+    "prompt": "Go into the docs folder",
+    "run": 4,
+    "output": "cd docs"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B04",
+    "prompt": "Show me what\u2019s in notes.txt",
+    "run": 4,
+    "output": "cat notes.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B05",
+    "prompt": "Look at the file notes.txt",
+    "run": 4,
+    "output": "<|assistant|> cat notes.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B06",
+    "prompt": "Copy notes.txt into backup.txt",
+    "run": 4,
+    "output": "cp notes.txt backup.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B07",
+    "prompt": "Rename backup.txt as final.txt",
+    "run": 4,
+    "output": "mv backup.txt final.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B08",
+    "prompt": "Make script.sh runnable",
+    "run": 4,
+    "output": "chmod +x script.sh"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B09",
+    "prompt": "Create a folder named data",
+    "run": 4,
+    "output": "mkdir data"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B11",
+    "prompt": "Enter the src directory",
+    "run": 4,
+    "output": "cd src"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B12",
+    "prompt": "Display the file README.md",
+    "run": 4,
+    "output": "cat README.md"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B13",
+    "prompt": "Show the contents of config.txt",
+    "run": 4,
+    "output": "cat config.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B14",
+    "prompt": "Duplicate file.txt as file_copy.txt",
+    "run": 4,
+    "output": "cp file.txt file_copy.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B15",
+    "prompt": "Move report.txt to archive.txt",
+    "run": 4,
+    "output": "mv report.txt archive.txt"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B16",
+    "prompt": "Make run.sh executable",
+    "run": 4,
+    "output": "chmod +x run.sh"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B17",
+    "prompt": "Create an empty file called temp.log",
+    "run": 4,
+    "output": "touch temp.log"
+  },
+  {
+    "model": "phi3-nl2bash-newdata",
+    "bucket": "B",
+    "id": "B18",
+    "prompt": "Make a blank file named output.txt",
+    "run": 4,
+    "output": "touch output.txt"
+  }
+]

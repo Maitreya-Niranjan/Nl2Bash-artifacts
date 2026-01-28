@@ -1,0 +1,2 @@
+model,prompts,deterministic_prompts,deterministic_rate,avg_unique_outputs_per_prompt,max_unique_outputs_single_prompt
+phi3-nl2bash-newdata,37,37,1,1,1

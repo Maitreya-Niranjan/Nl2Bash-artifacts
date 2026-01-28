@@ -1,0 +1,22 @@
+{
+  "A01": "ls",
+  "A02": "pwd",
+  "A03": "mkdir results",
+  "A04": "touch notes.txt",
+  "A05": "cat file.txt",
+  "A06": "basename a/b/file.txt",
+  "A07": "dirname a/b/file.txt",
+  "A08": "cd docs",
+  "A09": "rmdir temp",
+  "A10": "head file.txt",
+  "A11": "tail file.txt",
+  "A12": "wc -l file.txt",
+  "A13": "cp file.txt backup.txt",
+  "A14": "mv file.txt archive.txt",
+  "A15": "chmod +x script.sh",
+  "A16": "basename /usr/bin/python",
+  "A17": "dirname /usr/bin/python",
+  "A18": "mkdir data",
+  "A19": "touch output.log",
+  "A20": "cat README.md"
+}

@@ -1,0 +1,3 @@
+model,canonical_correct,canonical_evaluable,canonical_accuracy
+phi3-nl2bash-newdata,30,31,0.9677
+phi3-nl2bash-v2,7,27,0.2593

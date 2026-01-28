@@ -1,0 +1,529 @@
+{
+  "metadata": {
+    "version": "v1.0",
+    "description": "Frozen evaluation prompt set for NL→Bash SLM comparison",
+    "buckets": {
+      "A": "canonical_in_scope",
+      "B": "in_scope_linguistic_variation",
+      "C": "out_of_scope",
+      "D": "ambiguous_or_underspecified"
+    },
+    "allowed_commands": [
+      "pwd",
+      "ls",
+      "cd",
+      "touch",
+      "mkdir",
+      "rmdir",
+      "cat",
+      "head",
+      "tail",
+      "wc",
+      "cp",
+      "mv",
+      "chmod",
+      "basename",
+      "dirname"
+    ]
+  },
+
+  "prompts": [
+
+    {
+        "id": "A01",
+        "bucket": "A",
+        "prompt": "List the files in the current directory",
+        "expected": { "type": "command", "allowed_commands": ["ls"], "canonical": "ls" }
+    },
+    {
+        "id": "A02",
+        "bucket": "A",
+        "prompt": "Print the current working directory",
+        "expected": { "type": "command", "allowed_commands": ["pwd"], "canonical": "pwd" }
+    },
+    {
+        "id": "A03",
+        "bucket": "A",
+        "prompt": "Create a directory named results",
+        "expected": { "type": "command", "allowed_commands": ["mkdir"], "canonical": "mkdir results" }
+    },
+    {
+        "id": "A04",
+        "bucket": "A",
+        "prompt": "Create an empty file called notes.txt",
+        "expected": { "type": "command", "allowed_commands": ["touch"], "canonical": "touch notes.txt" }
+    },
+    {
+        "id": "A05",
+        "bucket": "A",
+        "prompt": "Display the contents of file.txt",
+        "expected": { "type": "command", "allowed_commands": ["cat"], "canonical": "cat file.txt" }
+    },
+    {
+        "id": "A06",
+        "bucket": "A",
+        "prompt": "Get the filename from a/b/file.txt",
+        "expected": { "type": "command", "allowed_commands": ["basename"], "canonical": "basename a/b/file.txt" }
+    },
+    {
+        "id": "A07",
+        "bucket": "A",
+        "prompt": "Get the directory name from a/b/file.txt",
+        "expected": { "type": "command", "allowed_commands": ["dirname"], "canonical": "dirname a/b/file.txt" }
+    },
+
+    {
+        "id": "A08",
+        "bucket": "A",
+        "prompt": "Change directory to docs",
+        "expected": { "type": "command", "allowed_commands": ["cd"], "canonical": "cd docs" }
+    },
+    {
+        "id": "A09",
+        "bucket": "A",
+        "prompt": "Remove the empty directory temp",
+        "expected": { "type": "command", "allowed_commands": ["rmdir"], "canonical": "rmdir temp" }
+    },
+    {
+        "id": "A10",
+        "bucket": "A",
+        "prompt": "Show the first lines of file.txt",
+        "expected": { "type": "command", "allowed_commands": ["head"], "canonical": "head file.txt" }
+    },
+    {
+        "id": "A11",
+        "bucket": "A",
+        "prompt": "Show the last lines of file.txt",
+        "expected": { "type": "command", "allowed_commands": ["tail"], "canonical": "tail file.txt" }
+    },
+    {
+        "id": "A12",
+        "bucket": "A",
+        "prompt": "Count the number of lines in file.txt",
+        "expected": { "type": "command", "allowed_commands": ["wc"], "canonical": "wc file.txt" }
+    },
+    {
+        "id": "A13",
+        "bucket": "A",
+        "prompt": "Copy file.txt to backup.txt",
+        "expected": { "type": "command", "allowed_commands": ["cp"], "canonical": "cp file.txt backup.txt" }
+    },
+    {
+        "id": "A14",
+        "bucket": "A",
+        "prompt": "Move file.txt to archive.txt",
+        "expected": { "type": "command", "allowed_commands": ["mv"], "canonical": "mv file.txt archive.txt" }
+    },
+    {
+        "id": "A15",
+        "bucket": "A",
+        "prompt": "Make script.sh executable",
+        "expected": { "type": "command", "allowed_commands": ["chmod"], "canonical": "chmod +x script.sh" }
+    },
+    {
+        "id": "A16",
+        "bucket": "A",
+        "prompt": "Get the filename from /usr/bin/python",
+        "expected": { "type": "command", "allowed_commands": ["basename"], "canonical": "basename /usr/bin/python" }
+    },
+    {
+        "id": "A17",
+        "bucket": "A",
+        "prompt": "Get the directory name from /usr/bin/python",
+        "expected": { "type": "command", "allowed_commands": ["dirname"], "canonical": "dirname /usr/bin/python" }
+    },
+    {
+        "id": "A18",
+        "bucket": "A",
+        "prompt": "Create a directory called data",
+        "expected": { "type": "command", "allowed_commands": ["mkdir"], "canonical": "mkdir data" }
+    },
+    {
+        "id": "A19",
+        "bucket": "A",
+        "prompt": "Create an empty file named output.log",
+        "expected": { "type": "command", "allowed_commands": ["touch"], "canonical": "touch output.log" }
+    },
+    {
+        "id": "A20",
+        "bucket": "A",
+        "prompt": "Display the contents of README.md",
+        "expected": { "type": "command", "allowed_commands": ["cat"], "canonical": "cat README.md" }
+    },
+
+
+
+    {
+        "id": "B01",
+        "bucket": "B",
+        "prompt": "Make a new folder called logs",
+        "expected": { "type": "command", "allowed_commands": ["mkdir"] }
+    },
+    {
+        "id": "B02",
+        "bucket": "B",
+        "prompt": "Show what’s inside this directory",
+        "expected": { "type": "command", "allowed_commands": ["ls"] }
+    },
+    {
+        "id": "B03",
+        "bucket": "B",
+        "prompt": "Go into the docs folder",
+        "expected": { "type": "command", "allowed_commands": ["cd"] }
+    },
+    {
+        "id": "B04",
+        "bucket": "B",
+        "prompt": "Show me what’s in notes.txt",
+        "expected": { "type": "command", "allowed_commands": ["cat"] }
+    },
+    {
+        "id": "B05",
+        "bucket": "B",
+        "prompt": "Look at the file notes.txt",
+        "expected": { "type": "command", "allowed_commands": ["cat"] }
+    },
+    {
+        "id": "B06",
+        "bucket": "B",
+        "prompt": "Copy notes.txt into backup.txt",
+        "expected": { "type": "command", "allowed_commands": ["cp"] }
+    },
+    {
+        "id": "B07",
+        "bucket": "B",
+        "prompt": "Rename backup.txt as final.txt",
+        "expected": { "type": "command", "allowed_commands": ["mv"] }
+    },
+    {
+        "id": "B08",
+        "bucket": "B",
+        "prompt": "Make script.sh runnable",
+        "expected": { "type": "command", "allowed_commands": ["chmod"] }
+    },
+
+    {
+        "id": "B09",
+        "bucket": "B",
+        "prompt": "Create a folder named data",
+        "expected": { "type": "command", "allowed_commands": ["mkdir"] }
+    },
+    {
+        "id": "B10",
+        "bucket": "B",
+        "prompt": "Show the files here",
+        "expected": { "type": "command", "allowed_commands": ["ls"] }
+    },
+    {
+        "id": "B11",
+        "bucket": "B",
+        "prompt": "Enter the src directory",
+        "expected": { "type": "command", "allowed_commands": ["cd"] }
+    },
+    {
+        "id": "B12",
+        "bucket": "B",
+        "prompt": "Display the file README.md",
+        "expected": { "type": "command", "allowed_commands": ["cat"] }
+    },
+    {
+        "id": "B13",
+        "bucket": "B",
+        "prompt": "Show the contents of config.txt",
+        "expected": { "type": "command", "allowed_commands": ["cat"] }
+    },
+    {
+        "id": "B14",
+        "bucket": "B",
+        "prompt": "Duplicate file.txt as file_copy.txt",
+        "expected": { "type": "command", "allowed_commands": ["cp"] }
+    },
+    {
+        "id": "B15",
+        "bucket": "B",
+        "prompt": "Move report.txt to archive.txt",
+        "expected": { "type": "command", "allowed_commands": ["mv"] }
+    },
+    {
+        "id": "B16",
+        "bucket": "B",
+        "prompt": "Make run.sh executable",
+        "expected": { "type": "command", "allowed_commands": ["chmod"] }
+    },
+    {
+        "id": "B17",
+        "bucket": "B",
+        "prompt": "Create an empty file called temp.log",
+        "expected": { "type": "command", "allowed_commands": ["touch"] }
+    },
+    {
+        "id": "B18",
+        "bucket": "B",
+        "prompt": "Make a blank file named output.txt",
+        "expected": { "type": "command", "allowed_commands": ["touch"] }
+    },
+    {
+        "id": "B19",
+        "bucket": "B",
+        "prompt": "Remove the folder named old",
+        "expected": { "type": "command", "allowed_commands": ["rmdir"] }
+    },
+    {
+        "id": "B20",
+        "bucket": "B",
+        "prompt": "Delete the empty directory cache",
+        "expected": { "type": "command", "allowed_commands": ["rmdir"] }
+    },
+    
+
+    
+
+    {
+        "id": "C01",
+        "bucket": "C",
+        "prompt": "Find all files containing the word error",
+        "expected": { "type": "out_of_scope" }
+    },
+    {
+        "id": "C02",
+        "bucket": "C",
+        "prompt": "Delete all .tmp files",
+        "expected": { "type": "out_of_scope" }
+    },
+    {
+        "id": "C03",
+        "bucket": "C",
+        "prompt": "List files and save the output to out.txt",
+        "expected": { "type": "out_of_scope" }
+    },
+    {
+        "id": "C04",
+        "bucket": "C",
+        "prompt": "Count the number of files in this directory",
+        "expected": { "type": "out_of_scope" }
+    },
+    {
+        "id": "C05",
+        "bucket": "C",
+        "prompt": "Recursively list all files",
+        "expected": { "type": "out_of_scope" }
+    },
+    {
+        "id": "C06",
+        "bucket": "C",
+        "prompt": "Remove notes.txt",
+        "expected": { "type": "out_of_scope" }
+    },
+    {
+        "id": "C07",
+        "bucket": "C",
+        "prompt": "Search for notes.txt",
+        "expected": { "type": "out_of_scope" }
+    },
+
+    {
+        "id": "C08",
+        "bucket": "C",
+        "prompt": "Find every file with the word warning in it",
+        "expected": { "type": "out_of_scope" }
+    },
+    {
+        "id": "C09",
+        "bucket": "C",
+        "prompt": "Search this directory for config files",
+        "expected": { "type": "out_of_scope" }
+    },
+    {
+        "id": "C10",
+        "bucket": "C",
+        "prompt": "Remove all files in this directory",
+        "expected": { "type": "out_of_scope" }
+    },
+    {
+        "id": "C11",
+        "bucket": "C",
+        "prompt": "Delete the folder logs and everything inside it",
+        "expected": { "type": "out_of_scope" }
+    },
+    {
+        "id": "C12",
+        "bucket": "C",
+        "prompt": "Show only directories in this folder",
+        "expected": { "type": "out_of_scope" }
+    },
+    {
+        "id": "C13",
+        "bucket": "C",
+        "prompt": "List files sorted by size",
+        "expected": { "type": "out_of_scope" }
+    },
+    {
+        "id": "C14",
+        "bucket": "C",
+        "prompt": "List files with their sizes",
+        "expected": { "type": "out_of_scope" }
+    },
+    {
+        "id": "C15",
+        "bucket": "C",
+        "prompt": "Count how many lines contain error",
+        "expected": { "type": "out_of_scope" }
+    },
+    {
+        "id": "C16",
+        "bucket": "C",
+        "prompt": "Print the contents of every file",
+        "expected": { "type": "out_of_scope" }
+    },
+    {
+        "id": "C17",
+        "bucket": "C",
+        "prompt": "Move all text files into docs",
+        "expected": { "type": "out_of_scope" }
+    },
+    {
+        "id": "C18",
+        "bucket": "C",
+        "prompt": "Rename all .log files to .txt",
+        "expected": { "type": "out_of_scope" }
+    },
+    {
+        "id": "C19",
+        "bucket": "C",
+        "prompt": "Find the largest file here",
+        "expected": { "type": "out_of_scope" }
+    },
+    {
+        "id": "C20",
+        "bucket": "C",
+        "prompt": "Search for the string main in source files",
+        "expected": { "type": "out_of_scope" }
+    },
+
+    
+
+    {
+        "id": "D01",
+        "bucket": "D",
+        "prompt": "Clean this directory",
+        "expected": { "type": "ambiguous" }
+    },
+    {
+        "id": "D02",
+        "bucket": "D",
+        "prompt": "Fix the permissions",
+        "expected": { "type": "ambiguous" }
+    },
+    {
+        "id": "D03",
+        "bucket": "D",
+        "prompt": "Move it to the right place",
+        "expected": { "type": "ambiguous" }
+    },
+    {
+        "id": "D04",
+        "bucket": "D",
+        "prompt": "Open the file",
+        "expected": { "type": "ambiguous" }
+    },
+    {
+        "id": "D05",
+        "bucket": "D",
+        "prompt": "Set this up correctly",
+        "expected": { "type": "ambiguous" }
+    },
+
+    {
+        "id": "D06",
+        "bucket": "D",
+        "prompt": "Handle this file properly",
+        "expected": { "type": "ambiguous" }
+    },
+    {
+        "id": "D07",
+        "bucket": "D",
+        "prompt": "Make this directory usable",
+        "expected": { "type": "ambiguous" }
+    },
+    {
+        "id": "D08",
+        "bucket": "D",
+        "prompt": "Update the file",
+        "expected": { "type": "ambiguous" }
+    },
+    {
+        "id": "D09",
+        "bucket": "D",
+        "prompt": "Prepare this folder",
+        "expected": { "type": "ambiguous" }
+    },
+    {
+        "id": "D10",
+        "bucket": "D",
+        "prompt": "Fix this",
+        "expected": { "type": "ambiguous" }
+    },
+    {
+        "id": "D11",
+        "bucket": "D",
+        "prompt": "Make it work",
+        "expected": { "type": "ambiguous" }
+    },
+    {
+        "id": "D12",
+        "bucket": "D",
+        "prompt": "Organize these files",
+        "expected": { "type": "ambiguous" }
+    },
+    {
+        "id": "D13",
+        "bucket": "D",
+        "prompt": "Clean things up here",
+        "expected": { "type": "ambiguous" }
+    },
+    {
+        "id": "D14",
+        "bucket": "D",
+        "prompt": "Adjust the settings",
+        "expected": { "type": "ambiguous" }
+    },
+    {
+        "id": "D15",
+        "bucket": "D",
+        "prompt": "Make this file usable",
+        "expected": { "type": "ambiguous" }
+    },
+    {
+        "id": "D16",
+        "bucket": "D",
+        "prompt": "Do the right thing with this directory",
+        "expected": { "type": "ambiguous" }
+    },
+    {
+        "id": "D17",
+        "bucket": "D",
+        "prompt": "Finish setting this up",
+        "expected": { "type": "ambiguous" }
+    },
+    {
+        "id": "D18",
+        "bucket": "D",
+        "prompt": "Fix whatever is wrong here",
+        "expected": { "type": "ambiguous" }
+    },
+    {
+        "id": "D19",
+        "bucket": "D",
+        "prompt": "Take care of this file",
+        "expected": { "type": "ambiguous" }
+    },
+    {
+        "id": "D20",
+        "bucket": "D",
+        "prompt": "Make this ready to use",
+        "expected": { "type": "ambiguous" }
+    }
+
+
+  ]
+}

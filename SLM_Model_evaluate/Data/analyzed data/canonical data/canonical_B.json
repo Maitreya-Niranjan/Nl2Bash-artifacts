@@ -1,0 +1,19 @@
+{
+  "B01": "mkdir logs",
+  "B02": "ls",
+  "B03": "cd docs",
+  "B04": "cat notes.txt",
+  "B05": "cat notes.txt",
+  "B06": "cp notes.txt backup.txt",
+  "B07": "mv backup.txt final.txt",
+  "B08": "chmod +x script.sh",
+  "B09": "mkdir data",
+  "B11": "cd src",
+  "B12": "cat README.md",
+  "B13": "cat config.txt",
+  "B14": "cp file.txt file_copy.txt",
+  "B15": "mv report.txt archive.txt",
+  "B16": "chmod +x run.sh",
+  "B17": "touch temp.log",
+  "B18": "touch output.txt"
+}
